@@ -3,9 +3,9 @@ FROM python:3.11-slim
 WORKDIR /app
 
 COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
+RUN pip install --no-cache-dir -r Requirements.txt
 
-COPY data/Salary_dataset.csv ./data/Salary_dataset.csv
+COPY data/Salary_dataset.csv ./Data/Salary_dataset.csv
 COPY train.py app.py ./
 
 RUN python train.py
