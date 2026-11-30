@@ -7,7 +7,7 @@ from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 from sklearn.model_selection import train_test_split
 
 # 1. Load dataset
-df = pd.read_csv("data/Salary_dataset.csv")
+df = pd.read_csv("Data/Salary_dataset.csv")
 df = df.drop(columns=["Unnamed: 0"], errors="ignore")
 
 # 2. Features & Target
